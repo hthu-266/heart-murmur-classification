@@ -82,3 +82,10 @@ A future reproduction requires the upstream feature-generation pipeline, access 
 This draft describes the project as a whole. Confirm the team members, individual contributions, dataset provenance, reuse permissions, and checkpoint-sharing rights before public release. Do not add an open-source license until ownership and permissions are established. Individual clinical records and case-level XAI plots are intentionally not distributed.
 
 **Disclaimer:** Educational/research use only; not a validated clinical diagnostic system.
+
+
+## Group report and attribution
+
+[Read the group research report](DAV_Group17.pdf). The report lists Huyen-Thu Ha as a coauthor alongside Dieu-My Nguyen, Xuan-Anh Vu, Minh-Khang Hong, Thanh-Hai Tran and Hanh-Trang Bui. Individual task assignments are not specified in the report.
+
+The report identifies the PhysioNet Challenge 2022 dataset and reports a validation-selected blend with test accuracy 75.35% and weighted accuracy 77.41%. The notebook-derived table above records different experimental results. The relationship between these runs has not been established.
