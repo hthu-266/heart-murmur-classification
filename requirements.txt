@@ -1,0 +1,11 @@
+# Inferred from notebook imports; not a tested lockfile.
+# Original saved runtime reported PyTorch 2.11.0+cu128.
+# Install PyTorch for your CUDA/CPU platform separately if needed.
+torch
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+ipython
+shap

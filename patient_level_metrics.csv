@@ -1,0 +1,11 @@
+split,model,decision_rule,accuracy,macro_f1,macro_auroc,macro_auprc,challenge_weighted_accuracy,patients,original_cell_zero_based
+validation,audio_only,argmax,0.8652,0.7941,0.9406,0.8309,0.8922,141,59
+validation,audio_only,threshold_tuned,0.844,0.7689,0.9406,0.8309,0.8587,141,59
+validation,metadata_fusion,argmax,0.844,0.7391,0.9318,0.822,0.8067,141,59
+validation,metadata_fusion,threshold_tuned,0.7943,0.7084,0.9318,0.822,0.8178,141,59
+test,audio_only,argmax,0.7746,0.6484,0.9091,0.7434,0.7407,142,41
+test,audio_only,threshold_from_validation,0.8099,0.6708,0.9091,0.7434,0.7444,142,41
+test,metadata_fusion,argmax,0.831,0.7209,0.8945,0.7088,0.7852,142,63
+test,metadata_fusion,threshold_from_validation,0.7817,0.687,0.8945,0.7088,0.7741,142,63
+validation,blend_alpha_0.10,argmax,0.8652,0.7941,0.9413,0.8326,0.8922,141,69
+test_exploratory,blend_alpha_0.80,argmax,0.831,0.7209,0.9025,0.7139,0.7852,142,71
